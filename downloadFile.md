@@ -11,7 +11,6 @@ Example:
 {
     "type": "downloadFile",
     "file": "https://github.com/Universal-Team/extras/raw/master/builds/Universal-Updater/Universal-Updater.cia",
-    "output": "sdmc:/Universal-Updater.cia",
-    "message": "Downloading Universal-Updater.cia"
+    "output": "sdmc:/Universal-Updater.cia"
 }
 ```
