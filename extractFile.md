@@ -6,16 +6,13 @@ The `extractFile` function has 4 parameters. It extracts files matching a regexp
 
 `output` -> Where should it be extracted?
 
-`message` -> Message while extracting.
-
 Example for extracting a folder:
 ```json
 {
     "type": "extractFile",
     "file": "/Spritesheets.zip",
     "input": "",
-    "output": "/LeafEdit/",
-    "message": "Extracting SpriteSheets... please wait."
+    "output": "/LeafEdit/"
 }
 ```
 *Note that the output folders **must** end in a `/`*
