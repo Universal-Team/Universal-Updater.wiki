@@ -13,7 +13,7 @@ Example for extracting a folder:
     "output": "/LeafEdit/"
 }
 ```
-*Note that the output folders **must** end in a `/`*
+⚠️ *Note that the output folders **must** end in a `/`*
 
 Example for extracting a file:
 ```json
