@@ -2,7 +2,6 @@ The `bootTitle` function has 3 parameters. It causes the specified app to be lau
 
 - `TitleID` -> The Title ID of the app to boot
 - `NAND` -> Whether the app is installed to NAND
-- `message` -> The message to show before booting
 
 Example:
 ```json
