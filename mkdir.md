@@ -1,6 +1,7 @@
 The `mkdir` function has 1 parameter. It makes a directory.
 
-`directory` -> The Directory which should be created. Don't Forget a `/` at the end, because it will also create all Sub Folders.
+- `directory` -> The directory and all parent directories which should be created
+  - Don't forget a trailing `/`
 
 Example:
 ```json
