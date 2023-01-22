@@ -9,7 +9,6 @@ Example:
 {
     "type": "bootTitle",
     "TitleID": "0x0004000004391700",
-    "NAND": false,
-    "message": "Booting app..."
+    "NAND": false
 }
 ```
