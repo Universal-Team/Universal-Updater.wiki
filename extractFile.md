@@ -1,10 +1,8 @@
-The `extractFile` function has 4 parameters. It extracts files matching a regexp from an archive.
+The `extractFile` function has 3 parameters. It extracts files matching a RegExp from an archive.
 
-`file` -> The Path to the Archive.
-
-`input` -> What exactly in the Archive should be extracted? This will be parsed as a RegExp
-
-`output` -> Where should it be extracted?
+- `file` -> The Path to the Archive
+- `input` -> What exactly in the Archive should be extracted? This will be parsed as a RegExp
+- `output` -> Where should it be extracted?
 
 Example for extracting a folder:
 ```json
