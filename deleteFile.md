@@ -1,8 +1,6 @@
-The `deleteFile` function has 2 parameters. It deletes the specified file.
+The `deleteFile` function has 1 parameter. It deletes the specified file.
 
-`file` -> The File, which should be deleted.
-
-`message` -> The Message while deleting.
+- `file` -> The File, which should be deleted
 
 Example:
 ```json
