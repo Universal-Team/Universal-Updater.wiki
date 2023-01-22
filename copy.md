@@ -9,7 +9,6 @@ Example:
 {
     "type": "copy",
     "source": "sdmc:/example.3dsx",
-    "destination": "sdmc:/3ds/example.3dsx",
-    "message": "Copying example.3dsx to sdmc:/3ds"
+    "destination": "sdmc:/3ds/example.3dsx"
 }
 ```
