@@ -17,7 +17,6 @@ Example:
     "repo": "Universal-Team/Universal-Updater",
     "file": "Universal-Updater.cia",
     "output": "sdmc:/Universal-Updater.cia",
-    "includePrereleases": false,
-    "message": "Downloading Universal-Updater.cia"
+    "includePrereleases": false
 }
 ```
