@@ -2,7 +2,6 @@ The `copy` function has 3 parameters. It copies the `source` file to the `destin
 
 - `source` -> The file to copy
 - `destination` -> Where to copy to
-- `message` -> The message to show while copying
 
 Example:
 ```json
