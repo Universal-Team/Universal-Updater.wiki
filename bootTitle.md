@@ -1,4 +1,4 @@
-The `bootTitle` function has 3 parameters. It causes the specified app to be launched.
+The `bootTitle` function has 2 parameters. It launches the specified app.
 
 - `TitleID` -> The Title ID of the app to boot
 - `NAND` -> Whether the app is installed to NAND
