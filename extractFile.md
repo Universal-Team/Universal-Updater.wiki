@@ -23,7 +23,6 @@ Example for extracting a file:
     "type": "extractFile",
     "file": "/LeafEdit.7z",
     "input": "LeafEdit.3dsx",
-    "output": "/3ds/LeafEdit.3dsx",
-    "message": "Extracting SpriteSheets... please wait."
+    "output": "/3ds/LeafEdit.3dsx"
 }
 ```
