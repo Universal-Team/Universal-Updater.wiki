@@ -8,7 +8,7 @@ You can find an example here:
 ```json
 {
     "type": "rmdir",
-    "directory": "sdmc:/3ds/oldFolder/unndeded"
+    "directory": "sdmc:/3ds/oldFolder/unndeded",
     "required": false
 }
 ```
