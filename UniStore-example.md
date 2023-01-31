@@ -64,7 +64,7 @@ Here is an example UniStore with one app. Note that UniStore files are actually 
                     "type": "downloadFile",
                     "file": "https://github.com/Universal-Team/extras/raw/master/builds/Universal-Updater/Universal-Updater.cia",
                     "output": "sdmc:/Universal-Updater.cia"
-                }
+                },
                 {
                     "type": "installCia",
                     "file": "/Universal-Updater.cia"
