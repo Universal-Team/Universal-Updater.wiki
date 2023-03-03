@@ -117,3 +117,29 @@ By: Universal-Bot
     "TextColor": "#CE50CF"
 }
 ```
+
+### Dark
+```json
+"Dark": {
+	"BGColor": "#17181a",
+	"BarColor": "#17181a",
+	"BarOutline": "#48494a",
+	"BoxInside": "#242629",
+	"BoxSelected": "#9881f7",
+	"BoxUnselected": "#000000",
+	"Description": "just a dark theme inspired by google play store and app store\n\nBy: Kris",
+	"DownListPrev": "#242629",
+	"EntryBar": "#17181a",
+	"EntryOutline": "#17181a",
+	"MarkSelected": "#303336",
+	"MarkUnselected": "#303336",
+	"ProgressbarIn": "#11991e",
+	"ProgressbarOut": "#aaadaa",
+	"SearchBar": "#232324",
+	"SearchBarOutline": "#232324",
+	"SideBarIconColor": "#bbbcbd",
+	"SideBarSelected": "#48494a",
+	"SideBarUnselected": "#242629",
+	"TextColor": "#FFFFFF"
+}
+```
