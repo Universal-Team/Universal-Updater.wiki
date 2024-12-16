@@ -13,7 +13,7 @@ Here is an example UniStore with one app. Note that UniStore files are actually 
         "bg_index": 1,
         "bg_sheet": 0,
         "revision": 91,
-        "version": 3
+        "version": 4
     },
     "storeContent": [
         {
