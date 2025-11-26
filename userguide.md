@@ -85,6 +85,7 @@ If you find a smartcard icon after some of the lines, that means, that resource 
 
 ## Queue
 On this screen you can found the selected and running downloads, and also you can remove items from the queue if you would like to do that.
+
 ![Empty queue](10_queue.bmp)
 
 ## Using Search
