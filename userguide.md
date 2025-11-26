@@ -1,4 +1,4 @@
-#User manual
+# User manual
 
 ##  Starting screen
 After starting the first time the Universal Updater you will see the default database (Universal DB) opened on your Nintendo 3DS's both screen. (Next time the latest.)
