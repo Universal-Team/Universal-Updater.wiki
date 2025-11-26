@@ -99,6 +99,7 @@ With the "Add Selection to Queue" button you can add to filter results to the Do
 On this page, you can set the Sort options and also the style of the top screen.
 In the 'Sort by' section you can select what shall be the index of the order.
 In the 'Direction' section you can select ascending or descending, in the 'Top Style' section you can switch between the list and grid view.
+
 ![Sort settings](12_sort.bmp)
 
 ## Settings
@@ -115,6 +116,7 @@ The options from top to down:
 
 ### Settings - Language
 You can choose the language you want to use the Universal Updater with.
+
 ![Settings - Language](14_setting-language.bmp)
 
 On this page with the icon bottom left, you can download compatible fonts.
@@ -125,6 +127,7 @@ In this menu you can select the Unistore you want to browse.
 ![Settings - Select Unistore](15_setting-select_unistore.bmp)
 
 Under the list of Unistores you can find 3 icons, which are give more possiblities.
+
 ![Settings - Select Unistore - Icons](15a_setting-select_unistore_icons.png)
 
 The options from left to right:
