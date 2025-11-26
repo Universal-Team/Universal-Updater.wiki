@@ -105,7 +105,9 @@ In the 'Direction' section you can select ascending or descending, in the 'Top S
 
 ## Settings
 On the settings page you can configure the Universal Updater.
+
 ![Settings - main menu](13_setting-main.bmp)
+
 The options from top to down:
 * Language... - you can change the language of the user interface.
 * Select Unistore... - add, remove and select the Unistore to browse.
