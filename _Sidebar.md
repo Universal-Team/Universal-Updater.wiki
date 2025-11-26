@@ -1,5 +1,5 @@
 ### App usage
-- TODO
+- [User guide](userguide)
 - [Custom themes](custom-themes)
 
 ### UniStore
@@ -21,6 +21,8 @@
     - [promptMessage](promptMessage)
     - [rmdir](rmdir)
     - [skip](skip)
+	- [screenshots](screenshots)
+	- [releasenotes](releasenotes)
 - [Sprite sheet](sprite-sheet)
 - [Example](unistore-example)
 - [Updating UniStore (2 to 3)](Updating-UniStore-%282-to-3%29)
