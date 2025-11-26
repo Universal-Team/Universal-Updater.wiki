@@ -31,9 +31,10 @@ At the bottom of the bottom screen you can find 3 icons:
 ![Icons for item](05_itemdownicons.png)
 
 The icons meaning from left to right are:
-Tags (start) - You can apply tags on the app with the tap of this icon.
-Screenshots (a stilized picture) - You can check the screenshot of the app with the tap of this icon.
-Release notes (a text file icon) - You can check the release notes (long textual content) of the app with the tap of this icon.
+
+- Tags (start) - You can apply tags on the app with the tap of this icon.
+- Screenshots (a stilized picture) - You can check the screenshot of the app with the tap of this icon.
+- Release notes (a text file icon) - You can check the release notes (long textual content) of the app with the tap of this icon.
 
 ### Tags
 Selecting the Tags on the previous screen you can set five type of tags.
@@ -56,7 +57,7 @@ Under the **Available downloads** section you will find the possible downloads.
 ![Download page](09_entry-download_with_sdicon.bmp)
 
 Each line is a different download option.
-For the Nintendo 3DS these are generaly:
+For the Nintendo 3DS these are generally:
 *  **3dsx**
 The only usable option if the software needs **kernel level access**.
 These **shall not be installed**, just copied to the /3ds/ path.
