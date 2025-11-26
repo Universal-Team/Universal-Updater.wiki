@@ -2,15 +2,18 @@
 
 ##  Starting screen
 After starting the first time the Universal Updater you will see the default database (Universal DB) opened on your Nintendo 3DS's both screen. (Next time the latest.)
+
 ![Starting screen](1_startscreen.bmp)
 
 ## Description of the screen
 On the top screen you can always see the entiries of the database.
 
 If any of the homebrew applications were updated you will find a green up arrow, in the down right corner of application icon.
+
 ![Updated entry](2_updated.png)
 
 On the bottom screen, on the left you can find the sidebar.
+
 ![Sidebar](3_sidebar.png)
 
 The meaning of the icons on the sidebar (from top to bottom):
@@ -22,7 +25,9 @@ The meaning of the icons on the sidebar (from top to bottom):
 * Settings (Cogwheel) - For changing the settings of the application
 
 ## Info - screen details
+
 ![Info screen]( 04_entry-with_ss_rn.bmp)
+
 Selecting an entry icon from on the top screen you can see the details of the title.
 On the top, there is the name of the application, and right below that you can the author the app. 
 Then you can find a short description of the app, the version, the category, the console type and the licence.
@@ -39,21 +44,25 @@ The icons meaning from left to right are:
 ### Tags
 Selecting the Tags on the previous screen you can set five type of tags.
 Tap on of the card suits or the star to add it to the title.
+
 ![Tags](06_browse-select_tag.bmp)
 
 ### Screenshot
 Selecting the Screenshots on the previous screen you can view the screenshots.
 On this screen with the **D-pad Left/Right**, you can go to the **previous/next picture**, and with the **D-pad Up/Down** you can **zoom in or out**.
+
 ![Screenshots](07_browse-screenshot.bmp)
 
 ### Release notes
 Selecting the Releasenotes on the previous screen you can view the release notes.
 On this screen with the** D-pad Up/Down** you can **scroll the text.**
+
 ![Release notes](08_browse-releasenotes.bmp)
 
 ## Downloads
 After you select an application (with A button or touch) you will see this screen.
 Under the **Available downloads** section you will find the possible downloads.
+
 ![Download page](09_entry-download_with_sdicon.bmp)
 
 Each line is a different download option.
@@ -81,7 +90,9 @@ On this screen you can found the selected and running downloads, and also you ca
 ## Using Search
 On this screen you can search on the title, author, category, and console.
 You can also filter on the tags. 
+
 ![Search & filter](11_searchandfilter.bmp)
+
 With the "Add Selection to Queue" button you can add to filter results to the Download list.
 
 ## Sort settings
@@ -110,9 +121,12 @@ On this page with the icon bottom left, you can download compatible fonts.
 
 ### Settings - Select Unistore
 In this menu you can select the Unistore you want to browse.
+
 ![Settings - Select Unistore](15_setting-select_unistore.bmp)
+
 Under the list of Unistores you can find 3 icons, which are give more possiblities.
 ![Settings - Select Unistore - Icons](15a_setting-select_unistore_icons.png)
+
 The options from left to right:
 * Remove - remove the selected database
 * Refresh - reload the database
@@ -122,9 +136,13 @@ If you choose this last one you, a new page opens.
 #### Add Unistore - Recommended Unistores
 After choosing the Add Unistore icon, this will be the next screen.
 On this screen you can choose from the list of recommended Unistores.
+
 ![Settings - Recommended Unistores](15b_setting-selectuni-add.bmp)
+
 At the bottom of this page, yo can also find the Add buttons.
+
 ![Settings - Recommended Unistores](15c_setting-selectuni-add_icons.png)
+
 The icons are from left to right:
 * Add with QR code - you can add an Unistore just simply with its QR code.
 * Add with keyboard - you can add an Unistore entering its URL with the on screen keyboard.
@@ -134,6 +152,7 @@ On this page you can switch on/off the followings:
 1. Automatic database update on startup
 2. Automatic update of the Universal Updater app.
 3. The usage of nightly builds 
+
 ![Settings - Auto update settings](16_setting-autoupdate.bmp)
 
 ### Settings - GUI settings
@@ -141,14 +160,17 @@ On this page you can switch on/off the followings:
 1. Use of the background of the loaded Unistore
 2. Use of custom fonst instead of system font
 Also you can change the theme in the third option. For themes check the recommended Unistores.
+
 ![Settings - GUI settings](17_setting-gui.bmp)
 
 ### Settings - Directory settings
 On this page you can change the directories for 3DSX, NDS, archive, shortcut and firm.
 Alos you can switch on/off the option to put the 3DSX files into subdirectories.
+
 ![Settings - Directory settings](18_setting-directory.bmp)
 
 ### Settings - Credits
 The Credits page of the Universal updater.
+
 ![Settings - Credits](19_setting-credits.bmp)
 
