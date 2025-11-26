@@ -3,18 +3,18 @@
 ##  Starting screen
 After starting the first time the Universal Updater you will see the default database (Universal DB) opened on your Nintendo 3DS's both screen. (Next time the latest.)
 
-![Starting screen](1_startscreen.bmp)
+![Starting screen](01_startscreen.bmp)
 
 ## Description of the screen
 On the top screen you can always see the entiries of the database.
 
 If any of the homebrew applications were updated you will find a green up arrow, in the down right corner of application icon.
 
-![Updated entry](2_updated.png)
+![Updated entry](02_updated.png)
 
 On the bottom screen, on the left you can find the sidebar.
 
-![Sidebar](3_sidebar.png)
+![Sidebar](03_sidebar.png)
 
 The meaning of the icons on the sidebar (from top to bottom):
 * Info (circeld I)- the bottom screen will show you the info about the selected title.
