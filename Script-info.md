@@ -41,4 +41,5 @@ Each item in the UniStore must have one `info` section, here is an example and e
 - `screenshots` is the screenshots to be displayed under the screenshots icon
 - `releasenotes` is the text to displayed under the releasenotes icon.
 - `last_updated` is the date and time the app was last updated, used for sorting by last updated so YYYY-MM-DD HH:MM is recommended
+   - Note: With v3.3.0 `YYYY-MM-DD at hh:mm (UTC)` (` (UTC)` is optional) is the one canonical date format allowed for relative date formatting; Non-standard dates will still display as before, without relative formatting support
 - `wiki` is not implemented yet
