@@ -6,7 +6,7 @@ Each item in the UniStore must have one `info` section, here is an example and e
     "author": "Universal-Team",
     "version": "v2.5.1",
     "category": ["utility"],
-    "stars": "9999",
+    "stars": 9999,
 	"color":"#683a2b",
     "console": ["3DS"],
     "description": "A multiapp, JSON script-based updater for Nintendo 3DS",
