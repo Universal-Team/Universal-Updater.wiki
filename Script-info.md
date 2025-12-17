@@ -6,6 +6,7 @@ Each item in the UniStore must have one `info` section, here is an example and e
     "author": "Universal-Team",
     "version": "v2.5.1",
     "category": ["utility"],
+    "stars": "9999",
 	"color":"#683a2b",
     "console": ["3DS"],
     "description": "A multiapp, JSON script-based updater for Nintendo 3DS",
@@ -32,6 +33,7 @@ Each item in the UniStore must have one `info` section, here is an example and e
 - `author` is the creator of the app, shown in the list and searchable
 - `version` is the version of the app, used to check if its been updated
 - `category` is an array of the categories of the app, used for filtering
+- `stars` is the "stars" or "likes" used for popularity sorting
 - `color` is the color code of the (?) icon background (?
 - `console` is an array of the consoles the app is for, usually `DS` and/or `3DS`
 - `description` is the description to show when selected, recommended to be under 270 characters, because of the overlaping informations.
