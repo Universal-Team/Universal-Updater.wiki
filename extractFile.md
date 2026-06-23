@@ -12,15 +12,21 @@ Example for extracting a folder:
     "input": "",
     "output": "/LeafEdit/"
 }
+{
+    "type": "extractFile",
+    "file": "/Spritesheets.zip",
+    "input": "^LeafEdit",
+    "output": "/LeafEdit"
+}
 ```
-⚠️ *Note that the output folders **must** end in a `/`*
+⚠️ *Note that the output folders **must** end in a `/` if they do not match the input name*
 
-Example for extracting a file:
+Example for extracting a file, `^` can be used to indicate the archive root:
 ```json
 {
     "type": "extractFile",
     "file": "/LeafEdit.7z",
-    "input": "LeafEdit.3dsx",
+    "input": "^LeafEdit.3dsx",
     "output": "/3ds/LeafEdit.3dsx"
 }
 ```
