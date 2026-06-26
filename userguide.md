@@ -68,12 +68,10 @@ Under the **Available downloads** section you will find the possible downloads.
 Each line is a different download option.
 For the Nintendo 3DS these are generally:
 *  **3dsx**
-The only usable option if the software needs **kernel level access**.
-These **shall not be installed**, just copied to the /3ds/ path.
+These **are not installed to the HOME menu**, just copied to the /3ds/ path.
 Start of item "installed" with this option can be started from the **Homebrew launcher**
 
 * **CIA**
-Usable  if the software needs only **user level access**.
 These **are installed** as other applications, and after install there will be an icon for the application on the HOME screen.
 You can launch this application with the tap of the icon on the HOME screen.
 
